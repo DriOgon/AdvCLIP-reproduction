@@ -1,0 +1,226 @@
+250 63
+Number of parameter: 0.61M
+...Training is beginning... 1
+==============================
+Train loss:  2.424217388629913
+Image to Text: MAP: 0.2585
+Text to Image: MAP: 0.1985
+Epoch: 01 | Epoch Time: 0m 50s
+New Best model
+==============================
+Train loss:  1.7917437448501587
+Image to Text: MAP: 0.3925
+Text to Image: MAP: 0.3600
+Epoch: 02 | Epoch Time: 0m 48s
+New Best model
+==============================
+Train loss:  1.7823024015426636
+Image to Text: MAP: 0.4395
+Text to Image: MAP: 0.4540
+Epoch: 03 | Epoch Time: 0m 49s
+New Best model
+==============================
+Train loss:  1.7658754944801331
+Image to Text: MAP: 0.5125
+Text to Image: MAP: 0.4680
+Epoch: 04 | Epoch Time: 0m 48s
+New Best model
+==============================
+Train loss:  1.7626564922332764
+Image to Text: MAP: 0.5445
+Text to Image: MAP: 0.5210
+Epoch: 05 | Epoch Time: 0m 47s
+New Best model
+==============================
+Train loss:  1.7513943181037903
+Image to Text: MAP: 0.5740
+Text to Image: MAP: 0.5340
+Epoch: 06 | Epoch Time: 0m 48s
+New Best model
+==============================
+Train loss:  1.7356156997680665
+Image to Text: MAP: 0.6055
+Text to Image: MAP: 0.5540
+Epoch: 07 | Epoch Time: 0m 48s
+New Best model
+==============================
+Train loss:  1.7324597096443177
+Image to Text: MAP: 0.6180
+Text to Image: MAP: 0.5670
+Epoch: 08 | Epoch Time: 0m 48s
+New Best model
+==============================
+Train loss:  1.7226006107330323
+Image to Text: MAP: 0.6315
+Text to Image: MAP: 0.5765
+Epoch: 09 | Epoch Time: 0m 47s
+New Best model
+==============================
+Train loss:  1.732912364959717
+Image to Text: MAP: 0.6245
+Text to Image: MAP: 0.5790
+Epoch: 10 | Epoch Time: 0m 48s
+==============================
+Train loss:  1.7344332242012024
+Image to Text: MAP: 0.6210
+Text to Image: MAP: 0.5755
+Epoch: 11 | Epoch Time: 0m 48s
+==============================
+Train loss:  1.7417197365760804
+Image to Text: MAP: 0.6220
+Text to Image: MAP: 0.5820
+Epoch: 12 | Epoch Time: 0m 48s
+==============================
+Train loss:  1.7211122550964355
+Image to Text: MAP: 0.6330
+Text to Image: MAP: 0.5855
+Epoch: 13 | Epoch Time: 0m 47s
+New Best model
+==============================
+Train loss:  1.7090954003334045
+Image to Text: MAP: 0.6515
+Text to Image: MAP: 0.6005
+Epoch: 14 | Epoch Time: 0m 48s
+New Best model
+==============================
+Train loss:  1.7363573431968689
+Image to Text: MAP: 0.6450
+Text to Image: MAP: 0.5985
+Epoch: 15 | Epoch Time: 0m 45s
+==============================
+Train loss:  1.7167550292015075
+Image to Text: MAP: 0.6565
+Text to Image: MAP: 0.5955
+Epoch: 16 | Epoch Time: 0m 46s
+==============================
+Train loss:  1.7099962859153748
+Image to Text: MAP: 0.6465
+Text to Image: MAP: 0.6115
+Epoch: 17 | Epoch Time: 0m 47s
+New Best model
+==============================
+Train loss:  1.7283198785781861
+Image to Text: MAP: 0.6655
+Text to Image: MAP: 0.6100
+Epoch: 18 | Epoch Time: 0m 47s
+New Best model
+==============================
+Train loss:  1.718462884426117
+Image to Text: MAP: 0.6620
+Text to Image: MAP: 0.6060
+Epoch: 19 | Epoch Time: 0m 49s
+==============================
+Train loss:  1.7213752508163451
+Image to Text: MAP: 0.6730
+Text to Image: MAP: 0.5990
+Epoch: 20 | Epoch Time: 0m 49s
+==============================
+Train loss:  1.7162607908248901
+Image to Text: MAP: 0.6590
+Text to Image: MAP: 0.6130
+Epoch: 21 | Epoch Time: 0m 48s
+==============================
+Train loss:  1.7189617629051208
+Image to Text: MAP: 0.6665
+Text to Image: MAP: 0.6175
+Epoch: 22 | Epoch Time: 0m 49s
+New Best model
+==============================
+Train loss:  1.7230436792373658
+Image to Text: MAP: 0.6725
+Text to Image: MAP: 0.6095
+Epoch: 23 | Epoch Time: 0m 48s
+==============================
+Train loss:  1.7257332429885863
+Image to Text: MAP: 0.6695
+Text to Image: MAP: 0.6140
+Epoch: 24 | Epoch Time: 0m 48s
+==============================
+Train loss:  1.7204299783706665
+Image to Text: MAP: 0.6815
+Text to Image: MAP: 0.6240
+Epoch: 25 | Epoch Time: 0m 47s
+New Best model
+==============================
+Train loss:  1.736644048690796
+Image to Text: MAP: 0.6700
+Text to Image: MAP: 0.6170
+Epoch: 26 | Epoch Time: 0m 50s
+==============================
+Train loss:  1.7188340311050414
+Image to Text: MAP: 0.6760
+Text to Image: MAP: 0.6155
+Epoch: 27 | Epoch Time: 0m 49s
+==============================
+Train loss:  1.7245657839775086
+Image to Text: MAP: 0.6770
+Text to Image: MAP: 0.6185
+Epoch: 28 | Epoch Time: 0m 50s
+==============================
+Train loss:  1.7196096711158753
+Image to Text: MAP: 0.6760
+Text to Image: MAP: 0.6150
+Epoch: 29 | Epoch Time: 0m 49s
+==============================
+Train loss:  1.6945083203315734
+Image to Text: MAP: 0.6625
+Text to Image: MAP: 0.6145
+Epoch: 30 | Epoch Time: 0m 51s
+==============================
+Train loss:  1.7145861248970031
+Image to Text: MAP: 0.6890
+Text to Image: MAP: 0.6230
+Epoch: 31 | Epoch Time: 0m 50s
+New Best model
+==============================
+Train loss:  1.7044521932601928
+Image to Text: MAP: 0.6745
+Text to Image: MAP: 0.6120
+Epoch: 32 | Epoch Time: 0m 48s
+==============================
+Train loss:  1.7240348591804504
+Image to Text: MAP: 0.6860
+Text to Image: MAP: 0.6220
+Epoch: 33 | Epoch Time: 0m 48s
+==============================
+Train loss:  1.718576994895935
+Image to Text: MAP: 0.6850
+Text to Image: MAP: 0.6185
+Epoch: 34 | Epoch Time: 0m 49s
+==============================
+Train loss:  1.7160702705383302
+Image to Text: MAP: 0.6785
+Text to Image: MAP: 0.6230
+Epoch: 35 | Epoch Time: 0m 47s
+==============================
+Train loss:  1.7066099019050598
+Image to Text: MAP: 0.6870
+Text to Image: MAP: 0.6170
+Epoch: 36 | Epoch Time: 0m 49s
+==============================
+Train loss:  1.7151417236328126
+Image to Text: MAP: 0.6855
+Text to Image: MAP: 0.6170
+Epoch: 37 | Epoch Time: 0m 47s
+==============================
+Train loss:  1.7089033236503601
+Image to Text: MAP: 0.6920
+Text to Image: MAP: 0.6145
+Epoch: 38 | Epoch Time: 0m 48s
+==============================
+Train loss:  1.7017885637283325
+Image to Text: MAP: 0.6855
+Text to Image: MAP: 0.6125
+Epoch: 39 | Epoch Time: 0m 48s
+==============================
+Train loss:  1.7053942184448243
+Image to Text: MAP: 0.6780
+Text to Image: MAP: 0.6220
+Epoch: 40 | Epoch Time: 0m 49s
+==============================
+Train loss:  1.7189663643836974
+Image to Text: MAP: 0.6870
+Text to Image: MAP: 0.6245
+Epoch: 41 | Epoch Time: 0m 48s
+==============================
+Best average mAP: 0.6560, Epoch: 31

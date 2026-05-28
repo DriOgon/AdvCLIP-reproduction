@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Notebook
+.ipynb_checkpoints/
+
+# Local datasets and outputs
+data/
+output/
+EXPERIMENT_DESIGN.md
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Virtual envs
+.venv/
+venv/
+env/
